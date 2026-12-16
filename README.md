@@ -27,6 +27,5 @@ Comming sooon
 <!-- This line is hidden in the rendered README. -->
 
 <!--
-TODO: Add Vivado utilization and timing results
-after running all the multiplier designs.
--->The chart summarizes RTL structure. FPGA utilization and post-route delay are pending. For each run, record the FPGA part, operand width, signedness, LUT and DSP counts, and input-to-output data path delay. For a like-for-like benchmark, match operand width and signedness as well as the FPGA target and synthesis settings.
+The chart summarizes RTL structure. FPGA utilization and post-route delay are pending. For each run, record the FPGA part, operand width, signedness, LUT and DSP counts, and input-to-output data path delay. For a like-for-like benchmark, match operand width and signedness as well as the FPGA target and synthesis settings.
+-->
