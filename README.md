@@ -1,1 +1,1 @@
-# Comparative-Study-of-Macs
+# Comparative-Study-of-Multipliers
