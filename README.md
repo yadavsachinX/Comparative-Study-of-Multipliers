@@ -23,5 +23,10 @@ A Verilog and SystemVerilog study of three combinational multiplier architecture
 For example, `4'hF × 4'hF` is `8'hE1` (225) for the unsigned designs and `8'h01` (1) for signed Booth.
 
 ## FPGA comparison
+Comming sooon
+<!-- This line is hidden in the rendered README. -->
 
-The chart summarizes RTL structure. FPGA utilization and post-route delay are pending. For each run, record the FPGA part, operand width, signedness, LUT and DSP counts, and input-to-output data path delay. For a like-for-like benchmark, match operand width and signedness as well as the FPGA target and synthesis settings.
+<!--
+TODO: Add Vivado utilization and timing results
+after running all the multiplier designs.
+-->The chart summarizes RTL structure. FPGA utilization and post-route delay are pending. For each run, record the FPGA part, operand width, signedness, LUT and DSP counts, and input-to-output data path delay. For a like-for-like benchmark, match operand width and signedness as well as the FPGA target and synthesis settings.
